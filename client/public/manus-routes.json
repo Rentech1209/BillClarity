@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "path": "/", "title": "BillClarity AI" },
+    { "path": "/404", "title": "Not found" }
+  ]
+}
